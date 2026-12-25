@@ -1,5 +1,7 @@
 # JoinShield
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/Yt55FpTN77)
+
 A Paper plugin that protects Minecraft servers from bot joins and chat spam.
 
 [Türkçe](#türkçe) · Paper 1.21.11 · Java 21 · Built with Claude
@@ -53,6 +55,10 @@ gradle build
 
 The plugin is written to `build/libs`. The protection logic is in `Guard.java`, which does not depend on Paper, and `GuardTest.java` tests it with a pretend clock.
 
+## Community
+
+News and help are on [Discord](https://discord.gg/Yt55FpTN77).
+
 ## Türkçe
 
 JoinShield, Minecraft sunucularını bot girişlerinden ve sohbet spamından koruyan bir Paper eklentisidir.
@@ -67,6 +73,8 @@ JoinShield, Minecraft sunucularını bot girişlerinden ve sohbet spamından kor
 **Neyi yapamaz?** İnternet hattını trafiğe boğan saldırıları durduramaz. Bunun için Minecraft'a uygun bir koruma servisi kullan ve sunucunun gerçek adresini gizli tut.
 
 **Kurulum:** Eklentiyi `plugins` klasörüne koy ve sunucuyu yeniden başlat. Mesajları Türkçe yapmak için `config.yml` içinde `language: tr` yaz ve `/joinshield reload` komutunu çalıştır. Velocity veya BungeeCord kullanıyorsan önce oyuncu adresi aktarımını ayarla.
+
+Duyurular ve yardım için [Discord sunucumuza](https://discord.gg/Yt55FpTN77) gel.
 
 ## License
 
