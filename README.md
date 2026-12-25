@@ -1,5 +1,7 @@
 # JoinShield
 
+![JoinShield: keeps bots out and lets your players in](docs/cover.png)
+
 [![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/Yt55FpTN77)
 
 A Paper plugin that protects Minecraft servers from bot joins and chat spam.
