@@ -1,0 +1,43 @@
+# en or tr
+language: en
+
+# Limits for one address. A whole IPv6 /64 network counts as one address.
+address:
+  joins: 6
+  seconds: 60
+  # Players online at the same time.
+  players: 4
+
+# Strict mode starts when more new players than this try to join in this time.
+attack:
+  new-players: 15
+  seconds: 10
+  # Strict mode ends after this much time without an attack.
+  calm-seconds: 60
+
+# In strict mode, new players must join twice, and only a few get in at a time.
+strict:
+  retry-after-seconds: 3
+  retry-within-seconds: 120
+  new-players: 3
+  seconds: 10
+
+# Players who have played this long are known. They can join during an attack.
+known-player-minutes: 10
+
+# auto: yes when online-mode is off, because anyone can use any name there.
+known-players-need-same-address: auto
+
+# Only new players are checked.
+chat:
+  enabled: true
+  messages: 5
+  seconds: 5
+  # The same long message from this many players is spam.
+  same-text-players: 3
+  same-text-seconds: 15
+
+# Address limits do not apply to these.
+# Behind a proxy, set up player address forwarding. Otherwise all players share the proxy's address.
+exempt-addresses:
+  - 127.0.0.1

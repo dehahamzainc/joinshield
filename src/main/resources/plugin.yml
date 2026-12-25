@@ -1,0 +1,21 @@
+name: JoinShield
+version: 0.1.0
+main: io.github.dehahamzainc.joinshield.JoinShield
+api-version: '1.21.11'
+description: Protects Paper servers from bot joins and chat spam.
+website: https://github.com/dehahamzainc/joinshield
+commands:
+  joinshield:
+    description: Shows or changes the protection.
+    usage: /<command> [status|auto|on|off|reload]
+    permission: joinshield.admin
+permissions:
+  joinshield.admin:
+    description: Use /joinshield.
+    default: op
+  joinshield.alerts:
+    description: See when strict mode starts and ends.
+    default: op
+  joinshield.bypass:
+    description: Skip the chat check.
+    default: op
